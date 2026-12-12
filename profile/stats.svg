@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1884, Total Contributions: 6934, Total Commits  : 20698, PRs Created: 388, PRs Commented: 618, PRs Reviewed: 305, Issues Created: 111, Issues Commented: 979</desc>
+        <desc id="descId">Total Stars Earned: 1884, Total Contributions: 6942, Total Commits  : 20704, PRs Created: 388, PRs Commented: 619, PRs Reviewed: 306, Issues Created: 111, Issues Commented: 979</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 4.012846545919611;
+        stroke-dashoffset: 4.012846443721318;
       }
     }
   
@@ -218,7 +218,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_commented"
-      >618</text></a>
+      >619</text></a>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)"><a href="https://github.com/search?q=reviewed-by%3Acgoldberg+-author%3Acgoldberg&amp;type=pullrequests">
@@ -233,7 +233,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_reviewed"
-      >305</text></a>
+      >306</text></a>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)"><a href="https://github.com/search?q=author%3Acgoldberg&amp;type=issues">
