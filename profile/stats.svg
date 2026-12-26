@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1885, Total Contributions: 7008, Total Commits  : 21005, PRs Created: 391, PRs Commented: 622, PRs Reviewed: 309, Issues Created: 111, Issues Commented: 979</desc>
+        <desc id="descId">Total Stars Earned: 1885, Total Contributions: 7008, Total Commits  : 21196, PRs Created: 391, PRs Commented: 622, PRs Reviewed: 309, Issues Created: 111, Issues Commented: 979</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 4.000237725094506;
+        stroke-dashoffset: 4.000235256890017;
       }
     }
   
@@ -188,7 +188,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >21k</text>
+      >21.2k</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)"><a href="https://github.com/search?q=author%3Acgoldberg&amp;type=pullrequests">
